@@ -1,1 +1,57 @@
-
+{
+  "spec": 2,
+  "name": "Purple Theme",
+  "description": "A beautiful dark purple theme with vibrant violet accents and lavender text.",
+  "authors": [
+    {
+      "name": "theryftontt-a11y"
+    }
+  ],
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": ["#171321"],
+    "BG_BASE_PRIMARY": ["#171321"],
+    "BACKGROUND_SECONDARY": ["#211A30"],
+    "BG_BASE_SECONDARY": ["#211A30"],
+    "BACKGROUND_TERTIARY": ["#110E1A"],
+    "BG_BASE_TERTIARY": ["#110E1A"],
+    "BACKGROUND_FLOATING": ["#302342"],
+    "BACKGROUND_NESTED_FLOATING": ["#3B2A52"],
+    "CHAT_INPUT_BACKGROUND": ["#302342"],
+    "INPUT_BACKGROUND": ["#302342"],
+    "BACKGROUND_MODIFIER_HOVER": ["#D8C4FF14"],
+    "BACKGROUND_MODIFIER_SELECTED": ["#A875F633"],
+    "BACKGROUND_MODIFIER_ACTIVE": ["#B69AE833"],
+    "TEXT_NORMAL": ["#E9DFF7"],
+    "TEXT_DEFAULT": ["#E9DFF7"],
+    "TEXT_PRIMARY": ["#F5EEFF"],
+    "HEADER_PRIMARY": ["#F5EEFF"],
+    "HEADER_SECONDARY": ["#E9DFF7"],
+    "TEXT_SECONDARY": ["#C9B9DE"],
+    "TEXT_MUTED": ["#9182A8"],
+    "CHANNELS_DEFAULT": ["#C9B9DE"],
+    "INTERACTIVE_NORMAL": ["#C9B9DE"],
+    "INTERACTIVE_HOVER": ["#F5EEFF"],
+    "INTERACTIVE_ACTIVE": ["#C9A7FF"],
+    "BG_BRAND": ["#A875F6"],
+    "BACKGROUND_BRAND": ["#A875F6"],
+    "TEXT_BRAND": ["#C9A7FF"],
+    "TEXT_LINK": ["#9AB8FF"],
+    "BORDER_SUBTLE": ["#D8C4FF1A"],
+    "BORDER_FAINT": ["#D8C4FF12"],
+    "FOCUS_PRIMARY": ["#C9A7FF"],
+    "TEXT_DANGER": ["#FF829B"],
+    "TEXT_POSITIVE": ["#8FE0B5"],
+    "TEXT_WARNING": ["#F3CE85"],
+    "BACKGROUND_MENTIONED": ["#A875F626"],
+    "BACKGROUND_MENTIONED_HOVER": ["#A875F633"]
+  },
+  "rawColors": {
+    "BRAND_500": "#A875F6",
+    "BRAND_530": "#BD96FF",
+    "BRAND_560": "#8055C9",
+    "PRIMARY_630": "#302342",
+    "PRIMARY_660": "#211A30",
+    "PRIMARY_700": "#171321",
+    "PRIMARY_800": "#110E1A"
+  }
+}
