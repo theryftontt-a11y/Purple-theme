@@ -1,5 +1,5 @@
 {
-  "spec": 2,
+  "spec": 3,
   "name": "Purple Theme",
   "description": "A beautiful dark purple theme with vibrant violet accents and lavender text.",
   "authors": [
@@ -55,3 +55,4 @@
     "PRIMARY_800": "#110E1A"
   }
 }
+"load string"
