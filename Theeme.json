@@ -1,0 +1,22 @@
+
+{
+  "name": "Crimson White",
+  "description": "A clean red and white Discord theme for Rain.",
+  "theme": {
+    "background": "#FFFFFF",
+    "backgroundSecondary": "#F5F5F5",
+    "backgroundTertiary": "#EEEEEE",
+    "text": "#171717",
+    "textMuted": "#777777",
+    "accent": "#E60026",
+    "accentHover": "#C90020",
+    "primary": "#E60026",
+    "secondary": "#FFFFFF",
+    "border": "#E60026",
+    "button": "#E60026",
+    "buttonText": "#FFFFFF",
+    "link": "#D00020",
+    "success": "#27AE60",
+    "danger": "#E60026"
+  }
+}
